@@ -1,0 +1,1 @@
+    >start /w cslmapview foo.cslmap.gz -output test.png -silent

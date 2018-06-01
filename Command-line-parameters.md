@@ -1,5 +1,6 @@
 CSLMapView now supports a set of command line parameters that specify how it behaves when it starts. 
-For example: `>start /w cslmapview.exe foo.cslmap.gz -output foo.png -silent`
+For example: 
+`start /W cslmapview.exe foo.cslmap.gz -output foo.png -silent`
 
 ## Options
 ### Automation
@@ -22,7 +23,13 @@ Option|Parameters|Meaning
 
 ## Examples
 
-Outputs images for all cslmap in CSLMapView directory using Windows Power Shell.
+### Using print area
+```PowerShell
+start /W cslmapview foo.cslmap.gz -printarea 0.5,0.4,0.6,0.6 -output test.png -silent -imagewidth 2000 -area 9
+```
+![map image](https://github.com/gansaku/CSLMapView/wiki/images/cli_exp01.png)
+
+### Outputs images for all cslmap files in CSLMapView directory using Windows Power Shell.
 ```PowerShell
 cd X:\foo\steamapps\common\Cities_Skylines\CSLMapView
 ls -File | where{$_.Name.EndsWith(".cslmap") -or $_.Name.EndsWith(".cslmap.gz")} | %{

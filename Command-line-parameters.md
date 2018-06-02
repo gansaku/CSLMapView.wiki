@@ -6,7 +6,7 @@ For example:
 ### Automation
 Option|Parameters|Meaning
 ---|---|---
-`-input`|*fileName*|Loads specified cslmap file. If this is the first parameter, -input can be omitted<br>`cslmapview foo.cslmap` is same as `cslmapview -input foo.cslmap`.
+`-input`|*fileName*|Loads specified cslmap file. If this is the first parameter, -input can be omitted. <br>`cslmapview foo.cslmap` is same as `cslmapview -input foo.cslmap`.
 `-output`|*fileName*|Writes map image to file. It should be specified with -input option, otherwise you'll get blank image file. All of png, jpeg, bmp and svg formats are supported.
 `-silent`| |The gui opens with minimized and shutdowns after execution. Since CSLMapView.exe returns control to the shell when it is started up, wait for completion with `start /W` (cmd.exe) or `Start-Process -Wait` (PowerShell) when writing batch processing.
 `-printarea`|*x1* **,** *y1* **,** *x2* **,** *y2* (0<=value<=1, x2-x1>0, y2-y1>0)|Adds print area. Coordinates must be specified from 0.0 to 1.0 range. For example<br> `cslmapview -area 0.333333,0.333333,0.666667,0.666667` Four numbers must be given as one argument. If you would like to insert space use double quotes as `cslmapview -area "0.25, 0.25, 0.75, 0.75"`

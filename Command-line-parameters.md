@@ -18,7 +18,7 @@ Option|Parameters|Meaning
 ### Temporary program configurations
 Option|Parameters|Meaning
 ---|---|---
-`-locale`|*localeName*|Sets UI's language. For example: `cslmapview -locale zh-CN`
+`-locale`|*localeName*|Sets gui's language. For example: `cslmapview -locale zh-CN`
 `-log`|**debug**\|**info**|For debugging use.
 
 ## Examples

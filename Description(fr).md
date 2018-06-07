@@ -1,4 +1,4 @@
-# CSL Map View (Version actuelle  4.0.0)
+CSL Map View (Version actuelle  4.0.0)
 
 Ce mod créé une image de votre carte. En fait, il utilise un exécutable externe (CSLMapView.exe; fourni avec le mod) pour créer l'image de la carte. Le mod consiste en la création de fichiers (*.cslmap et *.cslmap.gz) pour ce programme.  
 Si le mod ou la visionneuse ne fonctionne pas, envoyez un commentaire avec les logs. 

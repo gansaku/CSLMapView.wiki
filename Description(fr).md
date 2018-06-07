@@ -1,6 +1,5 @@
 # CSL Map View (Version actuelle  4.0.0)
 
-
 Ce mod créé une image de votre carte. En fait, il utilise un exécutable externe (CSLMapView.exe; fourni avec le mod) pour créer l'image de la carte. Le mod consiste en la création de fichiers (*.cslmap et *.cslmap.gz) pour ce programme.  
 Si le mod ou la visionneuse ne fonctionne pas, envoyez un commentaire avec les logs. 
 
@@ -9,9 +8,7 @@ mod : <SteamApps>/common/Cities_Skylines/CSLMapViewMod.log
 visionneuse : <SteamApps>/common/Cities_Skylines/CSLMapView/CSLMapView.log.
 
 
-
 CSLMapView.exe sera mis à jour lorsqu'une carte sera exportée avec le mod à jour. Si CSLMapView.exe est en cours d'exécution, il ne pourra pas être mis à jour. Assurez-vous qu'il ne soit pas lancé.
-
 
 
 ### Fonctionnalités :
@@ -29,13 +26,11 @@ CSLMapView.exe sera mis à jour lorsqu'une carte sera exportée avec le mod à j
 * Les langues similaires à l'anglais sont prises en charge.
 
 
-
 ### Configuration requise : 
 
 Windows 64bit (ne peut pas être lancé sur Mac et Linux). Testé uniquement sur Windows 10.   
 .NET Framework 4.5.2 ou supérieur   
 Attention à la consommation de la mémoire, si CSLMapView.exe est lancé en même temps que le jeu. CSLMapView.exe consomme de grandes quantités de mémoire.
-
 
 
 ### Usage :
@@ -50,12 +45,11 @@ Attention à la consommation de la mémoire, si CSLMapView.exe est lancé en mê
  Le bouton "Exporter et lancer la visionneuse" est également disponible. Il exécute les points 3. et 4. automatiquement.
 
 
-
 ### Mise à jour :
 
 - (visionneuse) Ajout des lignes de commande permettant le "batch processing". Détails [ici](Command-line-parameters) .
- Détails des précédentes mises à jour ici.
 
+ Détails des précédentes mises à jour [ici](https://steamcommunity.com/sharedfiles/filedetails/changelog/845665815).
 
 
 ### Avertissement :

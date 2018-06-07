@@ -53,7 +53,7 @@ Attention à la consommation de la mémoire, si CSLMapView.exe est lancé en mê
 
 ### Mise à jour :
 
-- (visionneuse) Ajout des lignes de commande permettant le "batch processing". Détails ici [github.com].
+- (visionneuse) Ajout des lignes de commande permettant le "batch processing". Détails [ici](Command-line-parameters) .
  Détails des précédentes mises à jour ici.
 
 

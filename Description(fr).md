@@ -4,7 +4,7 @@
 Ce mod créé une image de votre carte. En fait, il utilise un exécutable externe (CSLMapView.exe; fourni avec le mod) pour créer l'image de la carte. Le mod consiste en la création de fichiers (*.cslmap et *.cslmap.gz) pour ce programme. 
 Si le mod ou la visionneuse ne fonctionne pas, envoyez un commentaire avec les logs. 
 
-Log files : 
+### Log files : 
 mod : <SteamApps>/common/Cities_Skylines/CSLMapViewMod.log 
 visionneuse : <SteamApps>/common/Cities_Skylines/CSLMapView/CSLMapView.log.
 
@@ -14,7 +14,7 @@ CSLMapView.exe sera mis à jour lorsqu'une carte sera exportée avec le mod à j
 
 
 
-Fonctionnalités :
+### Fonctionnalités :
 
 Sauvegarder une image au format png, jpeg, bmp et svg.
 Sauvegarder la hauteur du terrain.
@@ -30,7 +30,7 @@ Les langues similaires à l'anglais sont prises en charge.
 
 
 
-Configuration requise : 
+### Configuration requise : 
 
 Windows 64bit (ne peut pas être lancé sur Mac et Linux). Testé uniquement sur Windows 10.
 .NET Framework 4.5.2 ou supérieur
@@ -38,7 +38,7 @@ Attention à la consommation de la mémoire, si CSLMapView.exe est lancé en mê
 
 
 
-Usage :
+### Usage :
 
 1. Activer ce mod dans le gestionnaire de contenu.
 2. Lorsque la partie est lancée, ouvrir les options du mod. Puis, appuyer sur le bouton "Exporter".
@@ -51,13 +51,13 @@ Usage :
 
 
 
-Mise à jour :
+### Mise à jour :
 
 - (visionneuse) Ajout des lignes de commande permettant le "batch processing". Détails ici [github.com].
  Détails des précédentes mises à jour ici.
 
 
 
-Avertissement :
+### Avertissement :
 
 Le créateur ne sera pas tenu responsable si la machine "freeze" à cause d'une insuffisance de mémoire ou si votre imprimante tombe en panne en essayant d'imprimer.
